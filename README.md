@@ -1,26 +1,44 @@
-# Bhanuja Karumuru
+<a href="https://bhanujakarumuru.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editor-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/editor-light.svg">
+    <img alt="Bhanuja Karumuru: software engineer in New York working on GPU kernels, LLM inference and backends. Final year, MS Computer Engineering at NYU and TA for GPU Architecture; previously SDE intern at Amazon; open to full-time roles from May 2027." src="assets/editor-dark.svg" width="100%">
+  </picture>
+</a>
 
-M.S. Computer Engineering at NYU Tandon. Former Software Development Engineer Intern at Amazon (Summer 2026).
+## 🔧 Things I've built
 
-I work across ML systems, backend engineering, and applied research. Recent work includes CUDA kernel experiments on H100, production-minded NLP pipelines, and backend systems work from startup and research settings. I also worked on dysarthric speech research that led to an IEEE SPCOM 2024 paper and a journal acceptance in 2026.
+| project | what it does | headline |
+| --- | --- | --- |
+| 🟧 [**MoEHotspot**](https://github.com/Bhanuu01/MoEHotspot) | Bit-exact Triton MoE kernels for Mixtral on H200 | **1.31–3.38× faster decode** |
+| 🟧 [**FusedLinearAttention**](https://github.com/Bhanuu01/Fused-Linear-Attention) | CUDA kernels fusing QKV projection + attention on H100 | **1.41× vs. PyTorch SDPA** |
+| 🟨 [**ClusterTriage**](https://github.com/Bhanuu01/clustertriage) | Agents that find why GPU jobs failed, with cited evidence | **97.8% right cause in top 3** |
+| 🟨 [**FloodIQ**](https://github.com/Bhanuu01/FloodIQ) | Street-level flood replay and forecasting for NYC, in 3D | **15-day forecasts** |
+| 🟪 [**Face_Recognition**](https://github.com/Bhanuu01/Face_Recognition) | Team project: doorbell-style face recognition pipeline | **Kafka · pgvector** |
+| 🟨 [**Deadline Detection**](https://github.com/Bhanuu01/Datanauts-Intelligent-Deadline-Expiry-Detection) | MLOps pipeline that finds deadlines in legal documents | **BERT NER + RoBERTa** |
 
-## Selected work
-- [Fused Linear Attention](https://github.com/Bhanuu01/Fused-Linear-Attention): CUDA study of fused and hybrid attention kernels on H100, with profiling, correctness checks, and memory-traffic analysis.
-- [Deadline Detection System](https://github.com/Bhanuu01/Datanauts-Intelligent-Deadline-Expiry-Detection): RoBERTa plus BERT NER pipeline for contract deadline extraction with MLflow, Docker, and review routing.
-- [Portfolio](https://bhanujakarumuru.com): a small 3D Manhattan where every landmark is something I built ([source](https://github.com/Bhanuu01/bhanujakarumuru.com)).
-- [Writing and case studies](https://bhanuu01.github.io): project deep dives, notes, and publications.
+🟧 GPU / kernels &nbsp; 🟨 ML systems &nbsp; 🟪 distributed systems &nbsp;·&nbsp; every one of these is a building in [my 3D city](https://bhanujakarumuru.com)
 
-## Open source
-- [conda](https://github.com/conda/conda/pulls?q=is%3Apr+author%3ABhanuu01): merged a fix that gives a clear error for invalid export platforms, plus a documentation fix.
-- [Lind-Project/lind-wasm](https://github.com/Lind-Project/lind-wasm/pulls?q=is%3Apr+author%3ABhanuu01): pull requests for syscall tests and `TIOCGWINSZ` ioctl handling in RawPOSIX.
+## ⚡ Right now
 
-## Interests
-- inference optimization and GPU systems
-- backend systems for ML products
-- practical ML infrastructure and evaluation
+- 🎓 Final year, MS Computer Engineering @ NYU Tandon, open to full-time SDE, ML infra and GPU / inference roles from May 2027
+- 🧑‍🏫 TA for GPU Architecture & Programming, Multicore Processors, Operating Systems and HCI
+- ☁️ Previously: SDE intern @ Amazon, session layer for an agentic-AI platform (1M+ sessions, P95 10s → ~1s)
 
-## Links
-- Portfolio: https://bhanujakarumuru.com
-- Writing and case studies: https://bhanuu01.github.io
-- LinkedIn: https://www.linkedin.com/in/bhanujakarumuru/
-- Email: bk3170@nyu.edu
+## 📄 Publications
+
+- **[Fusion of Data Augmentation for Improved Dysarthria Severity Classification](https://link.springer.com/article/10.1007/s11265-026-01999-6)**, Springer J. Signal Processing Systems, 2026
+- **[In-Domain Data Augmentation for Dysarthria Severity Classification](https://ieeexplore.ieee.org/document/10631597)**, IEEE SPCOM 2024
+
+## 🌱 Open source
+
+- [conda/conda](https://github.com/conda/conda/pulls?q=is%3Apr+author%3ABhanuu01): merged a fix that gives a clear error for invalid export platforms, plus a docs fix
+- [Lind-Project/lind-wasm](https://github.com/Lind-Project/lind-wasm/pulls?q=is%3Apr+author%3ABhanuu01): syscall tests and `TIOCGWINSZ` ioctl handling in RawPOSIX
+
+## 🧰 Toolbox
+
+`CUDA` `Triton` `PyTorch` `vLLM` `Hugging Face` `Python` `C/C++` `AWS` `DynamoDB` `Kafka` `PostgreSQL` `Redis` `Docker` `Kubernetes`
+
+## 📫 Say hi
+
+🏙️ [bhanujakarumuru.com](https://bhanujakarumuru.com) · ✍️ [case studies](https://bhanuu01.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/bhanujakarumuru/) · ✉️ [bk3170@nyu.edu](mailto:bk3170@nyu.edu)

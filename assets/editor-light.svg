@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" role="img" aria-label="Bhanuja Karumuru: software engineer working on GPU kernels, LLM inference and backends">
+<style>.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}.ln{animation:in .3s ease-out backwards}@keyframes in{from{opacity:0}}@media (prefers-reduced-motion:reduce){.ln,.cur{animation:none}}</style>
+<rect x=".5" y=".5" width="859" height="339" rx="10" fill="#FFFDF8" stroke="#E3D6C4"/>
+<path d="M1 31 V11 a10 10 0 0 1 10 -10 H849 a10 10 0 0 1 10 10 V31 Z" fill="#F1E9DD"/>
+<circle cx="18" cy="16" r="5.5" fill="#E0533D"/><circle cx="36" cy="16" r="5.5" fill="#F5C33B"/><circle cx="54" cy="16" r="5.5" fill="#6E8F57"/>
+<text x="430" y="20" text-anchor="middle" fill="#7A7166" font-size="11.5">bhanuja — about.ts</text>
+<rect x="1" y="31" width="215" height="285" fill="#F6EFE4"/>
+<text x="14" y="52" fill="#8A8175" font-size="10.5" letter-spacing=".5">EXPLORER</text>
+<text x="14" y="74" fill="#59544D" font-size="11.5">▾ bhanuja/</text>
+<text x="28" y="93" fill="#C2541F" font-size="11.5">▾ kernels/</text>
+<text x="42" y="112" fill="#C2541F" font-size="11.5">MoEHotspot.py</text>
+<text x="42" y="131" fill="#C2541F" font-size="11.5">FusedLinearAttention.cu</text>
+<text x="28" y="150" fill="#9A6400" font-size="11.5">▾ ml-systems/</text>
+<text x="42" y="169" fill="#9A6400" font-size="11.5">ClusterTriage.py</text>
+<text x="42" y="188" fill="#9A6400" font-size="11.5">FloodIQ.py</text>
+<text x="42" y="207" fill="#9A6400" font-size="11.5">DeadlineDetection.py</text>
+<text x="28" y="226" fill="#5A5BB8" font-size="11.5">▾ backends/</text>
+<text x="42" y="245" fill="#5A5BB8" font-size="11.5">FaceRecognition.py</text>
+<rect x="1" y="251" width="215" height="18" fill="#E6DACA"/>
+<text x="28" y="264" fill="#22161C" font-size="11.5">about.ts</text>
+<text x="28" y="283" fill="#59544D" font-size="11.5">resume.pdf</text>
+<rect x="216" y="31" width="120" height="26" fill="#FFFDF8"/><text x="229" y="48" fill="#22161C" font-size="11.5">about.ts  ×</text><line x1="216" y1="57" x2="859" y2="57" stroke="#E6DACA"/>
+<g class="ln" style="animation-delay:0.15s"><text x="238" y="80" fill="#C0B6A8" font-size="11" text-anchor="end">1</text>
+<text x="262" y="80" xml:space="preserve"><tspan fill="#B23A2A">export const </tspan><tspan fill="#9A6400">bhanuja</tspan><tspan fill="#22161C"> = {</tspan></text></g>
+<g class="ln" style="animation-delay:0.27s"><text x="238" y="101" fill="#C0B6A8" font-size="11" text-anchor="end">2</text>
+<text x="262" y="101" xml:space="preserve"><tspan fill="#22161C">  name: </tspan><tspan fill="#2F6B3A">'Bhanuja Karumuru'</tspan><tspan fill="#22161C">,</tspan></text></g>
+<g class="ln" style="animation-delay:0.39s"><text x="238" y="122" fill="#C0B6A8" font-size="11" text-anchor="end">3</text>
+<text x="262" y="122" xml:space="preserve"><tspan fill="#22161C">  based: </tspan><tspan fill="#2F6B3A">'New York, NY'</tspan><tspan fill="#22161C">,</tspan></text></g>
+<g class="ln" style="animation-delay:0.51s"><text x="238" y="143" fill="#C0B6A8" font-size="11" text-anchor="end">4</text>
+<text x="262" y="143" xml:space="preserve"><tspan fill="#22161C">  focus: [</tspan><tspan fill="#2F6B3A">'gpu kernels'</tspan><tspan fill="#22161C">, </tspan><tspan fill="#2F6B3A">'llm inference'</tspan><tspan fill="#22161C">, </tspan><tspan fill="#2F6B3A">'backends'</tspan><tspan fill="#22161C">],</tspan></text></g>
+<g class="ln" style="animation-delay:0.63s"><text x="238" y="164" fill="#C0B6A8" font-size="11" text-anchor="end">5</text>
+<text x="262" y="164" xml:space="preserve"><tspan fill="#22161C">  now: </tspan><tspan fill="#2F6B3A">'final year, MS CompE @ NYU · TA, GPU Architecture'</tspan><tspan fill="#22161C">,</tspan></text></g>
+<g class="ln" style="animation-delay:0.75s"><text x="238" y="185" fill="#C0B6A8" font-size="11" text-anchor="end">6</text>
+<text x="262" y="185" xml:space="preserve"><tspan fill="#22161C">  shipped: { amazon: </tspan><tspan fill="#2F6B3A">'1M+ sessions · P95 10s → 1s'</tspan><tspan fill="#22161C">, moe: </tspan><tspan fill="#2F6B3A">'3.38× decode'</tspan><tspan fill="#22161C"> },</tspan></text></g>
+<g class="ln" style="animation-delay:0.87s"><text x="238" y="206" fill="#C0B6A8" font-size="11" text-anchor="end">7</text>
+<text x="262" y="206" xml:space="preserve"><tspan fill="#22161C">  papers: </tspan><tspan fill="#5A5BB8">2</tspan><tspan fill="#22161C">, openSource: [</tspan><tspan fill="#2F6B3A">'conda'</tspan><tspan fill="#22161C">, </tspan><tspan fill="#2F6B3A">'lind-wasm'</tspan><tspan fill="#22161C">],</tspan></text></g>
+<g class="ln" style="animation-delay:0.99s"><text x="238" y="227" fill="#C0B6A8" font-size="11" text-anchor="end">8</text>
+<text x="262" y="227" xml:space="preserve"><tspan fill="#22161C">  hire: () => </tspan><tspan fill="#2F6B3A">'open to full-time SDE / ML infra / GPU from May 2027'</tspan><tspan fill="#22161C">,</tspan></text></g>
+<g class="ln" style="animation-delay:1.11s"><text x="238" y="248" fill="#C0B6A8" font-size="11" text-anchor="end">9</text>
+<text x="262" y="248" xml:space="preserve"><tspan fill="#22161C">};</tspan><tspan class="cur" fill="#22161C">▍</tspan></text></g>
+<g class="ln" style="animation-delay:1.23s"><text x="238" y="269" fill="#C0B6A8" font-size="11" text-anchor="end">10</text>
+<text x="262" y="269" xml:space="preserve"></text></g>
+<g class="ln" style="animation-delay:1.35s"><text x="238" y="290" fill="#C0B6A8" font-size="11" text-anchor="end">11</text>
+<text x="262" y="290" xml:space="preserve"><tspan fill="#8A847A">// → bhanujakarumuru.com: every landmark there is something I built</tspan></text></g>
+<path d="M1 316 H859 V329 a10 10 0 0 1 -10 10 H11 a10 10 0 0 1 -10 -10 Z" fill="#E0533D"/>
+<text x="14" y="332" fill="#fff" font-size="11">⎇ main ✓   0 ⚠  0 ✕</text><text x="846" y="332" text-anchor="end" fill="#fff" font-size="11">TypeScript · UTF-8 · Ln 2027, Col 5 · open to work</text></svg>
