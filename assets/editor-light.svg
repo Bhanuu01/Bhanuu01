@@ -31,7 +31,7 @@
 <g class="ln" style="animation-delay:0.63s"><text x="238" y="164" fill="#C0B6A8" font-size="11" text-anchor="end">5</text>
 <text x="262" y="164" xml:space="preserve"><tspan fill="#22161C">  now: </tspan><tspan fill="#2F6B3A">'final year, MS CompE @ NYU · TA, GPU Architecture'</tspan><tspan fill="#22161C">,</tspan></text></g>
 <g class="ln" style="animation-delay:0.75s"><text x="238" y="185" fill="#C0B6A8" font-size="11" text-anchor="end">6</text>
-<text x="262" y="185" xml:space="preserve"><tspan fill="#22161C">  shipped: { amazon: </tspan><tspan fill="#2F6B3A">'1M+ sessions · P95 10s → 1s'</tspan><tspan fill="#22161C">, moe: </tspan><tspan fill="#2F6B3A">'3.38× decode'</tspan><tspan fill="#22161C"> },</tspan></text></g>
+<text x="262" y="185" xml:space="preserve"><tspan fill="#22161C">  shipped: { amazon: </tspan><tspan fill="#2F6B3A">'1M+ sessions · P95 10s → 1s'</tspan><tspan fill="#22161C">, moe: </tspan><tspan fill="#2F6B3A">'4.9× decode'</tspan><tspan fill="#22161C"> },</tspan></text></g>
 <g class="ln" style="animation-delay:0.87s"><text x="238" y="206" fill="#C0B6A8" font-size="11" text-anchor="end">7</text>
 <text x="262" y="206" xml:space="preserve"><tspan fill="#22161C">  papers: </tspan><tspan fill="#5A5BB8">2</tspan><tspan fill="#22161C">, openSource: [</tspan><tspan fill="#2F6B3A">'conda'</tspan><tspan fill="#22161C">, </tspan><tspan fill="#2F6B3A">'lind-wasm'</tspan><tspan fill="#22161C">],</tspan></text></g>
 <g class="ln" style="animation-delay:0.99s"><text x="238" y="227" fill="#C0B6A8" font-size="11" text-anchor="end">8</text>

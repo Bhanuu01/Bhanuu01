@@ -10,7 +10,7 @@
 
 | project | what it does | headline |
 | --- | --- | --- |
-| 🟧 [**MoEHotspot**](https://github.com/Bhanuu01/MoEHotspot) | Bit-exact Triton MoE kernels for Mixtral on H200 | **1.31–3.38× faster decode** |
+| 🟧 [**MoEHotspot**](https://github.com/Bhanuu01/MoEHotspot) | Bit-exact Triton MoE kernels for Mixtral, Qwen3 and OLMoE on H200 | **up to 4.9× faster decode** |
 | 🟧 [**FusedLinearAttention**](https://github.com/Bhanuu01/Fused-Linear-Attention) | CUDA kernels fusing QKV projection + attention on H100 | **1.41× vs. PyTorch SDPA** |
 | 🟨 [**ClusterTriage**](https://github.com/Bhanuu01/clustertriage) | Agents that find why GPU jobs failed, with cited evidence | **97.8% right cause in top 3** |
 | 🟨 [**FloodIQ**](https://github.com/Bhanuu01/FloodIQ) | Street-level flood replay and forecasting for NYC, in 3D | **15-day forecasts** |
